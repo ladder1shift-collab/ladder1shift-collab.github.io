@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ladder Shift</title>
+<meta name="description" content="Ladder Shift — an elegant logic puzzle for Android: place the rungs, guide every marble to its colour. 100 levels, a Daily challenge, 5 languages.">
+<link rel="icon" href="img/icon.webp">
+<style>
+:root{--bg:#120d09;--card:#1c1510;--ink:#f3e9d6;--muted:#c4b49a;--brass:#e8b86a;--line:rgba(232,184,106,.22)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#2a1c10 0%,var(--bg) 60%) fixed;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif}
+main{max-width:880px;margin:0 auto;padding:20px 16px 56px}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+nav button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;cursor:pointer;min-height:40px}
+nav button[aria-pressed="true"]{background:var(--brass);color:#2a1a06;border-color:var(--brass);font-weight:700}
+.hero{text-align:center;margin-top:24px}
+.hero img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+h1{font:700 44px/1.1 Georgia,"Times New Roman",serif;color:var(--brass);margin:14px 0 6px}
+.tag{color:var(--muted);font-size:18px;margin:0 auto 22px;max-width:560px}
+.cta{display:inline-block;min-width:240px;padding:14px 22px;border-radius:14px;font-weight:700;border:1px dashed var(--line);color:var(--brass);background:var(--card)}
+.shots{display:flex;gap:14px;justify-content:center;margin:34px 0 8px;flex-wrap:wrap}
+.shots img{width:min(30%,240px);min-width:150px;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+ul.feat{list-style:none;padding:0;margin:28px auto;max-width:620px;display:grid;gap:10px}
+ul.feat li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+section[hidden]{display:none}
+footer{margin-top:36px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:14px;text-align:center}
+a{color:var(--brass)}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Language">
+  <button data-l="fr">Français</button><button data-l="en">English</button><button data-l="ar">العربية</button><button data-l="es">Español</button><button data-l="pt">Português</button>
+</nav>
+
+<div class="hero">
+  <img src="img/icon.webp" alt="Ladder Shift" width="96" height="96">
+  <h1>Ladder Shift</h1>
+</div>
+
+<section lang="fr" data-l="fr">
+  <p class="tag" style="text-align:center">Un puzzle de logique élégant : posez les barreaux, guidez chaque bille vers sa couleur.</p>
+  <p style="text-align:center"><span class="cta">Bientôt sur Google Play</span></p>
+  <ul class="feat">
+    <li>🧩 100 niveaux, une nouvelle mécanique à chaque chapitre</li>
+    <li>📅 Un Défi du jour et un défi hebdo, avec vos séries</li>
+    <li>🔮 10 collections de billes à débloquer</li>
+    <li>🌍 5 langues : français, anglais, arabe, espagnol, portugais</li>
+    <li>🤝 Gratuit, avec des publicités bien dosées</li>
+  </ul>
+  <footer><a href="privacy.html?lang=fr">Politique de confidentialité</a> · Contact : <a href="mailto:ladder1shift@gmail.com">ladder1shift@gmail.com</a></footer>
+</section>
+
+<section lang="en" data-l="en" hidden>
+  <p class="tag" style="text-align:center">An elegant logic puzzle: place the rungs, guide every marble to its colour.</p>
+  <p style="text-align:center"><span class="cta">Coming soon to Google Play</span></p>
+  <ul class="feat">
+    <li>🧩 100 levels, a new mechanic in every chapter</li>
+    <li>📅 A Daily challenge and a Weekly challenge, with streaks</li>
+    <li>🔮 10 marble sets to unlock</li>
+    <li>🌍 5 languages: English, French, Arabic, Spanish, Portuguese</li>
+    <li>🤝 Free to play, with fair ads</li>
+  </ul>
+  <footer><a href="privacy.html?lang=en">Privacy Policy</a> · Contact: <a href="mailto:ladder1shift@gmail.com">ladder1shift@gmail.com</a></footer>
+</section>
+
+<section lang="ar" dir="rtl" data-l="ar" hidden>
+  <p class="tag" style="text-align:center">لغز منطقي أنيق: ضع الدرجات ووجّه كل كرة إلى لونها.</p>
+  <p style="text-align:center"><span class="cta">قريبًا على Google Play</span></p>
+  <ul class="feat">
+    <li>🧩 100 مستوى، وآلية جديدة في كل فصل</li>
+    <li>📅 تحدٍّ يومي وتحدٍّ أسبوعي، مع سلاسلك</li>
+    <li>🔮 10 مجموعات كرات لفتحها</li>
+    <li>🌍 5 لغات: العربية، الفرنسية، الإنجليزية، الإسبانية، البرتغالية</li>
+    <li>🤝 مجانية، مع إعلانات معتدلة</li>
+  </ul>
+  <footer><a href="privacy.html?lang=ar">سياسة الخصوصية</a> · للتواصل: <a href="mailto:ladder1shift@gmail.com">ladder1shift@gmail.com</a></footer>
+</section>
+
+<section lang="es" data-l="es" hidden>
+  <p class="tag" style="text-align:center">Un puzle de lógica elegante: coloca los peldaños y guía cada canica a su color.</p>
+  <p style="text-align:center"><span class="cta">Muy pronto en Google Play</span></p>
+  <ul class="feat">
+    <li>🧩 100 niveles, una mecánica nueva en cada capítulo</li>
+    <li>📅 Un reto diario y un reto semanal, con rachas</li>
+    <li>🔮 10 colecciones de canicas por desbloquear</li>
+    <li>🌍 5 idiomas: español, inglés, francés, árabe, portugués</li>
+    <li>🤝 Gratis, con anuncios moderados</li>
+  </ul>
+  <footer><a href="privacy.html?lang=es">Política de privacidad</a> · Contacto: <a href="mailto:ladder1shift@gmail.com">ladder1shift@gmail.com</a></footer>
+</section>
+
+<section lang="pt" data-l="pt" hidden>
+  <p class="tag" style="text-align:center">Um quebra-cabeça de lógica elegante: coloque os degraus e guie cada bolinha até a sua cor.</p>
+  <p style="text-align:center"><span class="cta">Em breve no Google Play</span></p>
+  <ul class="feat">
+    <li>🧩 100 níveis, uma mecânica nova em cada capítulo</li>
+    <li>📅 Um desafio diário e um desafio semanal, com sequências</li>
+    <li>🔮 10 coleções de bolinhas para desbloquear</li>
+    <li>🌍 5 idiomas: português, inglês, francês, árabe, espanhol</li>
+    <li>🤝 Grátis, com anúncios moderados</li>
+  </ul>
+  <footer><a href="privacy.html?lang=pt">Política de privacidade</a> · Contato: <a href="mailto:ladder1shift@gmail.com">ladder1shift@gmail.com</a></footer>
+</section>
+
+<div class="shots">
+  <img src="img/accueil.webp" alt="Ladder Shift — home" width="480" height="939" loading="lazy">
+  <img src="img/niveau.webp" alt="Ladder Shift — level" width="480" height="939" loading="lazy">
+  <img src="img/billes.webp" alt="Ladder Shift — marble sets" width="480" height="939" loading="lazy">
+</div>
+</main>
+<script>
+(function(){
+  var L=['fr','en','ar','es','pt'];
+  function pick(l){
+    if(L.indexOf(l)<0)l='en';
+    document.querySelectorAll('section[data-l]').forEach(function(s){s.hidden=s.dataset.l!==l});
+    document.querySelectorAll('nav button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+    document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  }
+  var q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];
+  var nav=((navigator.languages&&navigator.languages[0])||navigator.language||'en').slice(0,2).toLowerCase();
+  pick(q||nav);
+  document.querySelectorAll('nav button').forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.l);history.replaceState(null,'','?lang='+b.dataset.l)})});
+})();
+</script>
+</body>
+</html>
